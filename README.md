@@ -120,3 +120,7 @@ support-automation-toolkit/
 ---
 
 Built by **Sajid Manzoor** · Technical Support & Operations
+
+## Investigation handover
+
+Include the time range, SIP response summary and API assertion failures in a handover. Treat parser flags as leads requiring packet or service evidence, not as definitive diagnoses.
