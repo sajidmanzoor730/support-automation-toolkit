@@ -126,4 +126,4 @@ Built by **Sajid Manzoor** · Technical Support & Operations
 Include the time range, SIP response summary and API assertion failures in a handover. Treat parser flags as leads requiring packet or service evidence, not as definitive diagnoses.
 
 <!-- Maintenance verification guidance -->
-**Verification checklist:** Test missing inputs, malformed records and repeated runs; ensure failed operations report a useful error without exposing credentials.
+**How to verify:** Use one authorized, sanitized fixture for the handover and record the command or collection version that generated the evidence. Separate an observed response or parser flag from the next diagnostic check so the next person can reproduce it.
